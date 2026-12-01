@@ -1,0 +1,26 @@
+.center{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.table{
+    border: 5px solid green;
+    width:800px;
+    border-collapse: collapse;
+    
+}
+thead{
+    background-color:grey;
+    color: yellow;
+    height: 50px;
+}
+#email{
+    width:250px;
+}
+tbody tr{
+    height: 50px;
+}
+td{
+    border: 2px solid black;
+    /* border-collapse: collapse; */
+}
