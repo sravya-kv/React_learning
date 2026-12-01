@@ -1,27 +1,20 @@
-import { useState } from "react";
+// import { useState } from "react";
 import "./App.css";
+import Card from "./components/Card";
+import Products from "./components/Products";
+// import Form from "./components/Form";
+// import Display_form from "./components/Display_form";
 
 function App() {
+  // return <Form />;
+  // return <Display_form/>;
 
-  const[count,setCount]=useState(2)
 
-  
-function addNum(){
-  console.log("num")
-  setCount(count+2)
-}
+  return(
+  // <Card/>
 
-function subNum(){
-  setCount(count-2)
-}
-  return (
-    <div>
-      <button onClick={addNum}>+</button>
-      <div>{count}</div>
-
-      <button onClick={subNum} > - </button>
-    </div>
-  );
+  <Products/>
+  )
 }
 
 export default App;
