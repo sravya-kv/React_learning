@@ -1,42 +1,58 @@
-import React from 'react'
+import { useState } from 'react'
 import './table.css'
-export default function Table() {
+export default function Table({theaders,tdata}) {
+  const [searchTerm,setSearchTerm]=useState("")
+  const [filteredData, setFilteredData] = useState(tdata)
+
+
+
+  // function handleSearch(e){
+  //   setSearchTerm(e.target.value)
+
+  //   const filterResult = filteredData?.filter((item)=>{
+  //     return(
+  //       item.name.toLowerCase().includes(e.target.value.toLowerCase())
+  //     )
+  //   })
+
+  //   setFilteredData(filterResult)
+
+
+
+  // }
+
+
+
   return (
     <div className='center'>
+      <div className='search-container'>
+        {/* <input type="text" className='search-input' name="searchValue" value={searchTerm} onChange={handleSearch}/> */}
+      </div>
       <table className='table'>
         <thead>
             <tr>
-                <th> Name</th>
-                <th> Age</th>
-                <th id='email'>email</th>
-                <th>status</th>
+                {theaders?.map((item,index)=>{
+                  return(
+                    <th key={index}> {item.label}</th>
+                  )
+                })}
+                
             </tr>
         </thead>
         <tbody>
-            <tr>
-                <td>
-                    Sravya
-                </td>
-                <td>24</td>
-                <td>afsdddf</td>
-                <td>active</td>
-            </tr>
-              <tr>
-                <td>
-                    Sravya
-                </td>
-                <td>24</td>
-                <td>afsdddf</td>
-                <td>active</td>
-            </tr>
-              <tr>
-                <td>
-                    Sravya
-                </td>
-                <td>24</td>
-                <td>afsdddf</td>
-                <td>active</td>
-            </tr>
+          {filteredData?.map((item)=>{
+            return(
+              <tr key={item.id}>{theaders?.map((th)=>{
+                return(
+                  <td key={th.key}>{item[th.key]}</td>
+                )
+              })}</tr>
+
+            )
+
+          })}
+          
+          
         </tbody>
     
       </table>
