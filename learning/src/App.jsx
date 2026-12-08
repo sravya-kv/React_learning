@@ -17,13 +17,15 @@ function App() {
     }
   ]
   const tdata=[
-    {id:1,
+
+
+    {
+      id:1,
       name:"Sarvaya",
       totalMarks:50,
-
-
-
     },
+
+    
     {id:2,
       name:"Kiran",
       totalMarks:55,
