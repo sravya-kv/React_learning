@@ -1,0 +1,38 @@
+.center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.search-container{
+    display: flex;
+    justify-content: end;
+    width: 100%;
+    margin-bottom: 50px;
+}
+.search-input{
+    height:30px;
+    padding: 5px;
+    font-size: 14px;
+}
+.table{
+    border: 5px solid green;
+    width:800px;
+    border-collapse: collapse;
+    
+}
+thead{
+    background-color:grey;
+    color: yellow;
+    height: 50px;
+}
+#email{
+    width:250px;
+}
+tbody tr{
+    height: 50px;
+}
+td{
+    border: 2px solid black;
+    /* border-collapse: collapse; */
+}
